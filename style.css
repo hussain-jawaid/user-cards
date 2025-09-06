@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Form Container */
+.form-container {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  margin-bottom: 40px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 5px;
+  background: #333;
+  color: #fff;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.form-container button:hover {
+  background: #666;
+}
+
+/* Card Layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  background: #222;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.user-remove-btn {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: red;
+  color: black;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.user-remove-btn:hover::before {
+  content: "Remove user";
+  background-color: gray;
+  color: rgb(169, 168, 168);
+  padding: 7px 14px;
+  border-radius: 4px;
+  width: 85px;
+  font-size: 14px;
+  position: absolute;
+  top: -35px;
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 5px 0;
+}
+
+.card p.role {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card p.bio {
+  font-size: 13px;
+  color: #ddd;
+}
